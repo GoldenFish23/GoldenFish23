@@ -1,4 +1,6 @@
-# VIJAY VISHWAKARMA
+## *VIJAY B. VISHWAKARMA*
+
+*AI Engineer / Data Scientist*
 
 I'm a programmer focused on Python, NLP, and system-level automation. I enjoy building efficient solutions, working with data, and understanding how things work under the hood.
 
@@ -42,21 +44,20 @@ I'm a programmer focused on Python, NLP, and system-level automation. I enjoy bu
 
 ## Projects and Learning
 I use this space to track progress, share experiments, and contribute to open-source code that aligns with my interests.
-### LinkedIn Post Scheduler with AI-Generated Content
+### 1. LinkedIn Post Scheduler with AI-Generated Content
 Built an AI-powered LinkedIn content scheduler using Flask, Cohere AI, SMTP automation, and APIs. Enabled autonomous, error-free content posting, accelerating account growth by 20%.
 
-### Music Recommender using K-Means Clustering
+### 2. Music Recommender using K-Means Clustering
 Created a music recommendation engine using K-Means on Spotify data with a Django backend. Improved discovery strategies that can enhance platform engagement by up to 15%.
 
-### Notepad Clone
+### 3. Notepad Clone
 Developed a custom notepad application with font, file, and UI customization options, replicating core features of the classic Notepad.
 
-### Classification with Academic Success Dataset
+### 4. Classification with Academic Success Dataset
 Trained a classification model to predict academic outcomes based on key indicators, reaching an accuracy of 82.4%.
 
-### Vehicle Parking Management System
+### 5. Vehicle Parking Management System
 Designed a backend-integrated PHP application for managing parking space allocation with a MySQL database.
-
 
 ## Website
 Portfolio: [Duron | Vijay B. Vishwakarma](https://duron-su2n.onrender.com/leadership)

@@ -1,10 +1,15 @@
 ## *VIJAY B. VISHWAKARMA*
-
 *AI Engineer / Data Scientist*
 
-I'm a programmer focused on Python, NLP, and system-level automation. I enjoy building efficient solutions, working with data, and understanding how things work under the hood.
+> More focused in solving problem and exploring creativity than boring stuffs. Building tools and software that helps in increasing productivity and humans enjoying a span of life.<br>
+> #### *Interests*:<br>
+> - Logics & Coding
+> - Braining
+> - Artificial Intelligence
+> - Finance (Quant)
+> - Games
 
-## Skills
+### *Skills*
 ### Languages: 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org)
 [![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)](https://isocpp.org)
@@ -36,32 +41,36 @@ I'm a programmer focused on Python, NLP, and system-level automation. I enjoy bu
 [![Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)](https://colab.research.google.com)
 [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com)
 
-## Current Interests
-- Improving NLP workflows with Hugging Face tools
-- Exploring graph problems and competitive programming
-- Building reusable scripts for system tasks
-- Learning more about centralized AI systems
+### *Current Understanding*
+> 1. Agentic AI & Automated Systems
+> 2. Complex System Designing
+> 3. Low Level Softwares
+> 4. Mathematical Economics
+> 5. Finance & Market
 
-## Projects and Learning
-I use this space to track progress, share experiments, and contribute to open-source code that aligns with my interests.
-### 1. LinkedIn Post Scheduler with AI-Generated Content
-Built an AI-powered LinkedIn content scheduler using Flask, Cohere AI, SMTP automation, and APIs. Enabled autonomous, error-free content posting, accelerating account growth by 20%.
+### *Accomplished Projects*
+> A list of projects developed with & without AI. Each project is developed to resolve a real world problem.<br>
+> <b>*Contribution in projects will be appreciated.*</b><br>
 
-### 2. Music Recommender using K-Means Clustering
-Created a music recommendation engine using K-Means on Spotify data with a Django backend. Improved discovery strategies that can enhance platform engagement by up to 15%.
+#### 1. Agent N
+> A *fully customizable AI* that can process your query and give practically possible answers reliably. *Powered by <b>Nemotron*</b>, this is a well-engineered Chatbot that can check <b>*different perspective*</b> of your query before reaching a conclusion.<br>
+> <b>Link:</b> [GoldenFish23|Agent-N](https://agentn-frontend.onrender.com/)
 
-### 3. Notepad Clone
-Developed a custom notepad application with font, file, and UI customization options, replicating core features of the classic Notepad.
+#### 2. Voice Cloned Translator
+> One of its kind, an AI that can <b>*Dub Audio*</b> while keeping the authenticity of vocal features. With a smart system architecture that bind some of the state of art models - <b>*Gemma, Coqui TTS & Whisper*</b> altogether with <b>*Rust*</b> for best speed.<br>
+> <b>Link:</b> [GoldenFish23|Voice-Cloned-Translator](https://github.com/GoldenFish23/Voice-Cloned-Translator)
 
-### 4. Classification with Academic Success Dataset
-Trained a classification model to predict academic outcomes based on key indicators, reaching an accuracy of 82.4%.
+#### 3. Musica TUI
+> If online music lags your device while playing game or engineering with high RAM consumption. This is perfect for a Music Lovers who want to listen music. Just download the app & song and <b>*play your favourite song under 35 mb*</b>.<br>
+> <b>Link:</b> [GoldenFish23|Musica-TUI](https://github.com/GoldenFish23/Musica-TUI)
 
-### 5. Vehicle Parking Management System
-Designed a backend-integrated PHP application for managing parking space allocation with a MySQL database.
+#### 4. NSE Market Analysis
+> <b>*Live Analysis and Prediction of Market*</b> with <b>*Statistics & Finance models*</b>. Keeping track on companies that loses and win markets, Market volume etc, informations necessary for <b>Trading Firms<b>.<br>
 
-## Website
-Portfolio: [Duron | Vijay B. Vishwakarma](https://duron-su2n.onrender.com/leadership)
+### *Website*
+> Portfolio: [Duron | Vijay B. Vishwakarma](https://duron-su2n.onrender.com/leadership)
 
-## Contact
-- Email: [fishgolden0023@gmail.com](fishgolden0023@gmail.com)
-- Linkedin: [https://www.linkedin.com/in/vijay-b-vishwakarma](https://www.linkedin.com/in/vijay-b-vishwakarma)
+### *Contact*
+> Email: [fishgolden0023@gmail.com](fishgolden0023@gmail.com)<br>
+> Linkedin: [https://www.linkedin.com/in/vijay-b-vishwakarma](https://www.linkedin.com/in/vijay-b-vishwakarma)<br>
+> Github: [https://github.com/GoldenFish23](https://github.com/GoldenFish23)

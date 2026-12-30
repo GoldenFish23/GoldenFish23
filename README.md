@@ -65,7 +65,7 @@
 > <b>Link:</b> [GoldenFish23|Musica-TUI](https://github.com/GoldenFish23/Musica-TUI)
 
 #### 4. NSE Market Analysis
-> <b>*Live Analysis and Prediction of Market*</b> with <b>*Statistics & Finance models*</b>. Keeping track on companies that loses and win markets, Market volume etc, informations necessary for <b>Trading Firms<b>.<br>
+> <b>*Live Analysis and Prediction of Market*</b> with <b>*Statistics & Finance models*</b>. Keeping track on companies that loses and win markets, Market volume etc, informations necessary for <b>Trading Firms</b>.<br>
 
 ### *Website*
 > Portfolio: [Duron | Vijay B. Vishwakarma](https://duron-su2n.onrender.com/leadership)
@@ -74,3 +74,6 @@
 > Email: [fishgolden0023@gmail.com](fishgolden0023@gmail.com)<br>
 > Linkedin: [https://www.linkedin.com/in/vijay-b-vishwakarma](https://www.linkedin.com/in/vijay-b-vishwakarma)<br>
 > Github: [https://github.com/GoldenFish23](https://github.com/GoldenFish23)
+
+![Duron - Logo](https://github.com/GoldenFish23/GoldenFish23/blob/main/Screenshot%202026-12-16%20204548.png)
+*Powered by* <b>Duron</b>.

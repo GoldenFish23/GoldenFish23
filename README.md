@@ -1,10 +1,10 @@
 ## *VIJAY B. VISHWAKARMA*
 *AI Engineer / Data Scientist*
 
-> More focused in solving problem and exploring creativity than boring stuffs. Building tools and software that helps in increasing productivity and humans enjoying a span of life.<br>
+> More focused in solving problem and exploring creativity than repetitive tasks. Building tools and software that helps in increasing productivity and let humans enjoy a span of their precious time.<br>
 > #### *Interests*:<br>
 > - Logics & Coding
-> - Braining
+> - Brainstorming
 > - Artificial Intelligence
 > - Finance (Quant)
 > - Games
@@ -65,7 +65,7 @@
 > <b>Link:</b> [GoldenFish23|Musica-TUI](https://github.com/GoldenFish23/Musica-TUI)
 
 #### 4. NSE Market Analysis
-> <b>*Live Analysis and Prediction of Market*</b> with <b>*Statistics & Finance models*</b>. Keeping track on companies that loses and win markets, Market volume etc, informations necessary for <b>Trading Firms</b>.<br>
+> <b>*Live Analysis and Prediction of Market*</b> with <b>*Statistics & Finance models*</b>. Keeping track on companies that loses and win markets, Market volume etc, information necessary for <b>Trading Firms</b>.<br>
 
 ### *Website*
 > Portfolio: [Duron | Vijay B. Vishwakarma](https://duron-su2n.onrender.com/leadership)
